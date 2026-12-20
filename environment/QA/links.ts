@@ -5,4 +5,8 @@ export const useful={
     "radio_url" : "https://playwright-playground.com/basic/radio-buttons",
     "drop_down_url" : "https://playwright-playground.com/basic/dropdown",
     "hover_url" : "https://playwright-playground.com/basic/hover",
+    "accessblity_tree" : "https://playwright-playground.com/locators/accessibility-tree",
+    "appearanddisappear" : "https://playwright-playground.com/dynamic/appear-disappear",
+    "progressbar" : "https://playwright-playground.com/dynamic/progress-bar",
+    "auto_complete" : "https://playwright-playground.com/forms/autocomplete",
 }
